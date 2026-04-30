@@ -1,0 +1,99 @@
+:root {
+  --primary-color: #002366; /* Royal Blue */
+  --primary-dark: #001A4D;
+  --secondary-color: #B8860B; /* Dark Gold/Bronze */
+  --secondary-light: #D4AF37;
+  --accent-color: #DDE1E7;
+  --bg-color: #F8F9FA; /* Marble Light */
+  --card-bg: #FFFFFF;
+  --text-color: #1A202C;
+  --text-muted: #718096;
+  --light-bg: #EDF2F7;
+  --font-main: 'Outfit', sans-serif;
+  --font-heading: 'Playfair Display', serif;
+  --shadow: 0 10px 30px rgba(0, 35, 102, 0.05);
+  --shadow-hover: 0 20px 40px rgba(0, 35, 102, 0.1);
+  --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  background-image: radial-gradient(circle at 2px 2px, rgba(0,0,0,0.02) 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 20px;
+  }
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--font-main); background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; overflow-x: hidden; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); color: var(--secondary-color); }
+a { text-decoration: none; color: inherit; }
+
+/* Containers */
+.container { width: 90%; max-width: 1200px; margin: 0 auto; }
+.section { padding: 6rem 0; }
+.section-title { font-size: 2.8rem; color: var(--secondary-color); margin-bottom: 1.5rem; text-align: center; font-weight: 700; position: relative; }
+.section-title::after { content: ''; display: block; width: 60px; height: 3px; background: var(--primary-color); margin: 1rem auto 0; }
+.section-text { font-size: 1.2rem; max-width: 800px; margin: 0 auto 3rem; text-align: center; color: #555; }
+.bg-light { background-color: var(--light-bg); }
+.text-center { text-align: center; }
+
+/* Hero */
+.hero { height: 50vh; display: flex; align-items: center; justify-content: center; text-align: center; position: relative; color: white; }
+.hero-home { background: url('/images/hero_home_1777565928927.png') center/cover no-repeat; }
+.hero-eucharist { background: url('/images/hero_eucharist_1777566029037.png') center/cover no-repeat; }
+.hero-saints { background: url('/images/hero_saints_1777566291915.png') center/cover no-repeat; }
+.hero-rosary { background: url('/images/hero_rosary_1777566207034.png') center/cover no-repeat; }
+.hero-franciscan { background: url('/images/hero_franciscan_1777566490424.png') center/cover no-repeat; }
+.hero-marian { background: url('/images/hero_marian_1777566562073.png') center/cover no-repeat; }
+.hero-adoration { background: url('/images/hero_eucharist_1777566029037.png') center/cover no-repeat; }
+.hero-overlay { background: rgba(0, 0, 0, 0.5); padding: 3rem; border-radius: 15px; animation: fadeIn 1s ease-out; backdrop-filter: blur(5px); }
+.hero-overlay h1 { font-size: 3.5rem; margin-bottom: 1rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.8); }
+.hero-overlay p { font-size: 1.4rem; font-weight: 300; }
+
+/* Grid & Cards */
+.grid-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2.5rem; }
+.card { background: white; border-radius: 12px; padding: 2rem; box-shadow: var(--shadow); transition: var(--transition); border: 1px solid rgba(11, 32, 70, 0.05); }
+.card.clickable:hover { box-shadow: var(--shadow-hover); transform: translateY(-5px); cursor: pointer; border-color: var(--primary-color); }
+.card-img-top { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 1.5rem; transition: var(--transition); }
+.card:hover .card-img-top { transform: scale(1.02); }
+.card-title { font-size: 1.6rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--secondary-color); }
+.card-subtitle { font-size: 1.1rem; color: var(--primary-color); margin-bottom: 1rem; font-weight: 600; font-family: var(--font-main); letter-spacing: 0.5px; text-transform: uppercase;}
+
+/* Utils */
+.loader { text-align: center; font-size: 1.2rem; color: var(--primary-color); padding: 2rem; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.fade-in { animation: fadeIn 0.8s cubic-bezier(0.1, 0.7, 0.1, 1) forwards; }
+
+/* Modals */
+.modal-overlay { position: fixed; top:0; left:0; width:100%; height:100vh; background:rgba(0,0,0,0.6); z-index: 2000; display:flex; justify-content:center; align-items:center; backdrop-filter:blur(4px); }
+.modal-content { background:#fff; padding:2.5rem; border-radius:15px; width:90%; max-width:700px; position:relative; max-height:90vh; overflow-y:auto; box-shadow:0 15px 30px rgba(0,0,0,0.2); }
+.close-btn { position:absolute; top:15px; right:20px; font-size:2rem; cursor:pointer; color:#aaa; font-weight:bold; }
+.close-btn:hover { color:#333; }
+
+/* Blockquote */
+blockquote { font-size: 1.3rem; font-style: italic; color: #444; border-left: 5px solid var(--primary-color); padding: 1.5rem; background: var(--light-bg); border-radius: 0 10px 10px 0; }
+blockquote footer { margin-top: 1rem; font-weight: bold; color: var(--primary-color); text-align: right; }
+
+@media (max-width: 768px) {
+    .hero-overlay h1 { font-size: 2.5rem; }
+}

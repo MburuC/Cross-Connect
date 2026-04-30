@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Lanciano Eucharistic Miracle",
+    "location": "Lanciano",
+    "country": "Italy",
+    "year": 750,
+    "description": "During Mass, a monk doubting the real presence of Jesus in the Eucharist saw the host turn into physical flesh and the wine into physical blood. Scientific tests centuries later in 1970 confirmed the flesh is human cardiac tissue (heart muscle) and the blood is type AB.",
+    "approved_by_church": true,
+    "image": "/static/images/eucharist/lanciano.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Sokolka Eucharistic Miracle",
+    "location": "Sokółka",
+    "country": "Poland",
+    "year": 2008,
+    "description": "A consecrated Host that accidentally fell was placed in a vessel of water to dissolve, following normal procedures. A week later, a red stain resembling blood appeared on it. Scientists confirmed the red material was interwoven with the bread and was identical to heart muscle tissue in a state of agony.",
+    "approved_by_church": true,
+    "image": "/static/images/eucharist/sokolka.jpg"
+  }
+]

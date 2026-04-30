@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "mystery_name": "Joyful",
+    "title": "The Annunciation",
+    "scripture_reference": "Luke 1:26-38",
+    "meditation": "The Angel Gabriel announces to Mary that she will be the Mother of God. Mary says 'Yes' to God. Let us pray for the humility to align our will with His.",
+    "image": "/static/images/rosary/annunciation.jpg"
+  },
+  {
+    "id": 2,
+    "mystery_name": "Joyful",
+    "title": "The Visitation",
+    "scripture_reference": "Luke 1:39-56",
+    "meditation": "Mary visits her cousin Elizabeth to help her. Let us pray for true charity and the desire to serve others.",
+    "image": "/static/images/rosary/visitation.jpg"
+  },
+  {
+    "id": 3,
+    "mystery_name": "Joyful",
+    "title": "The Nativity",
+    "scripture_reference": "Luke 2:1-20",
+    "meditation": "Jesus is born in a humble stable in Bethlehem. Let us pray for detachment from the things of this world and love for the poor.",
+    "image": "/static/images/rosary/nativity.jpg"
+  },
+  {
+    "id": 4,
+    "mystery_name": "Joyful",
+    "title": "The Presentation",
+    "scripture_reference": "Luke 2:22-38",
+    "meditation": "Mary and Joseph present Jesus in the Temple. Let us pray for the virtue of obedience to God's law.",
+    "image": "/static/images/rosary/presentation.jpg"
+  },
+  {
+    "id": 5,
+    "mystery_name": "Joyful",
+    "title": "The Finding of Jesus in the Temple",
+    "scripture_reference": "Luke 2:41-52",
+    "meditation": "Mary and Joseph find Jesus teaching in the Temple after searching for three days. Let us pray for true joy in finding Jesus in our lives.",
+    "image": "/static/images/rosary/finding.jpg"
+  }
+]
